@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BookSwap - Propuesta</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    header img {
+      height: 50px; /* Ajusta el tamaño del logo */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/Logo.png" alt="Logo BookSwap">
+    <h1>BookSwap</h1>
+    <nav>
+      <a href="#valor">Propuesta</a> |
+      <a href="#clientes">Clientes</a> |
+      <a href="#validacion">Validación</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="valor">
+      <h2>Propuesta de valor</h2>
+      <p>BookSwap es una plataforma web que permite a los lectores intercambiar libros usados fácilmente en su ciudad, promoviendo 
+        la lectura accesible, sostenible y la construcción de una comunidad local de amantes de los libros.</p>
+    </section>
+
+    <section id="clientes">
+      <h2>Segmento de clientes</h2>
+      <p>Personas que disfrutan leer y buscan nuevas lecturas sin gastar mucho.
+
+Lectores preocupados por el medio ambiente que prefieren reutilizar antes que comprar nuevos libros.
+
+Comunidades locales o grupos de lectura que quieren compartir recursos y fomentar la cultura.</p>
+    </section>
+
+    <section id="validacion">
+      <h2>Validación / Contacto</h2>
+      <p>Ayúdanos respondiendo este breve formulario:</p>
+
+      <form action="confirmacion.html" method="get">
+ 
+        <label for="nombre">Nombre</label><br>
+        <input id="nombre" name="nombre" required><br>
+
+        <label for="interes">¿Te interesa este producto/servicio?</label><br>
+        <select id="interes" name="interes">
+          <option>Sí</option>
+          <option>No</option>
+          <option>Tal vez</option>
+        </select><br>
+
+        <label for="precio">Precio que pagarías (USD)</label><br>
+        <input id="precio" name="precio" type="number" min="0"><br>
+
+        <label for="coment">Comentario</label><br>
+        <textarea id="coment" name="coment"></textarea><br>
+
+         <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 BookSwap</p>
+  </footer>
+</body>
+</html>
